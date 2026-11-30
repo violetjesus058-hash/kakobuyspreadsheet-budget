@@ -7,15 +7,17 @@ const siteDescription = 'Explore Kakobuy Spreadsheet 2026 links for budget sneak
 function pageUrl(relativePath) {
   const cleanPath = relativePath === 'index.md'
     ? '/'
-    : `/${relativePath.replace(/\.md$/, '').replace(/\/index$/, '')}`
+    : `/${relativePath.replace(/\.md$/, '').replace(/\/index$/, '')}/`
   return `${hostname}${cleanPath}`
 }
 
 export default defineConfig({
   title: siteTitle,
+  titleTemplate: false,
   description: siteDescription,
   lang: 'en-US',
   cleanUrls: 'with-subfolders',
+  srcExclude: ['README.md'],
 
   head: [
     ['script', { async: '', src: 'https://www.googletagmanager.com/gtm.js?id=GTM-5M5VQ9MW' }],
@@ -71,7 +73,7 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: '/favicon.png',
+    logo: { src: '/favicon.png', alt: 'Kakobuy Spreadsheet Budget logo' },
     siteTitle,
     nav: [
       { text: 'Home', link: '/' },
@@ -90,5 +92,8 @@ export default defineConfig({
 
   sitemap: {
     hostname,
+    transformItems(items) {
+      return items.map((item) => ({ ...item, url: item.url.endsWith('/') ? item.url : `${item.url}/` }))
+    },
   },
 })

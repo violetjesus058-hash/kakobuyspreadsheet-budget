@@ -1,5 +1,5 @@
 ---
-title: Kakobuy Spreadsheet Budget Privacy Policy
+title: Privacy Policy | Kakobuy Spreadsheet Budget
 description: Privacy Policy for the independent Kakobuy Spreadsheet budget and navigation directory.
 ---
 
