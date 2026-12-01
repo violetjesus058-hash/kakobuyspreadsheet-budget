@@ -28,7 +28,7 @@ export default defineConfig({
     `],
     ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
-    ['meta', { name: 'google-site-verification', content: 'EnHLB-w90YQehCBgwxYRUVhmDEotaHdd9hx4cwuVWeM' }],
+    ['meta', { name: 'google-site-verification', content: 'R68trWpwMy-vOPe5vU1CJMG7qXqn_vntc2GVi8mI0TI' }],
     ['script', {}, `
       (function() {
         function sendTracking(eventName) {
